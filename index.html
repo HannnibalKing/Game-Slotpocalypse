@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slotpocalypse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <p class="eyebrow">Arcade protocol // build 0.1</p>
+      <h1>Slotpocalypse</h1>
+      <p class="lede">Three reels. One collapsing city. Keep the lights on.</p>
+    </header>
+
+    <section class="game" aria-labelledby="game-title">
+      <div class="game-topline">
+        <div>
+          <p class="eyebrow">Active machine</p>
+          <h2 id="game-title">The Last Jackpot</h2>
+        </div>
+        <div class="stat"><span>Credits</span><strong id="credits">100</strong></div>
+        <div class="stat"><span>Survival</span><strong id="survival">0%</strong></div>
+      </div>
+
+      <div class="reels" aria-live="polite" aria-label="Slot result">
+        <div class="reel" id="reel-0">7</div>
+        <div class="reel" id="reel-1">7</div>
+        <div class="reel" id="reel-2">7</div>
+      </div>
+
+      <div class="controls">
+        <label>Stake <input id="stake" type="number" min="1" max="20" value="5"></label>
+        <button id="spin" type="button">Spin the city</button>
+        <button id="reset" class="secondary" type="button">Reset</button>
+      </div>
+      <p id="status" class="status" role="status">The grid is waiting.</p>
+    </section>
+
+    <section class="log-panel" aria-labelledby="log-title">
+      <div class="section-heading"><p class="eyebrow">Run history</p><h2 id="log-title">Recent events</h2></div>
+      <ol id="event-log" class="event-log"><li>System online. No plugins loaded.</li></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

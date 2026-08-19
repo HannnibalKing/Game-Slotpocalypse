@@ -1,0 +1,13 @@
+{
+  "name": "game-slotpocalypse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency-free slot game foundation with plugin hooks",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
